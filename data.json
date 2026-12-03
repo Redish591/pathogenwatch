@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T08:10:06.852Z",
+  "last_updated": "2026-12-03T14:10:12.105Z",
   "outbreak": "Hantavirus 2026 — MV Hondius (Andes virus)",
   "keywords": [
     "hantavirus",
@@ -2446,6 +2446,15 @@
   "news": [
     {
       "src": "News",
+      "time": "01 Dec 11:35",
+      "title": "Genomes show a deadly hantavirus spread person to person aboard a cruise ship",
+      "tag": "u",
+      "url": "https://www.msn.com/en-us/news/other/genomes-show-a-deadly-hantavirus-spread-person-to-person-aboard-a-cruise-ship/ar-AA2iEpHn",
+      "live": true,
+      "added": "2026-12-03T14:10:10.407Z"
+    },
+    {
+      "src": "News",
       "time": "23 Nov 06:00",
       "title": "Hantavirus symptoms can take up to 8 weeks to appear after exposure",
       "tag": "u",
@@ -3334,15 +3343,6 @@
       "url": "https://theconversation.com/hantavirus-in-africa-why-climate-change-rats-and-weak-surveillance-are-worrying-scientists-282628",
       "live": true,
       "added": "2026-07-14T13:11:10.828Z"
-    },
-    {
-      "src": "News",
-      "time": "13 Jul 11:00",
-      "title": "Experts warn rodents nesting in your HVAC unit can spark fires, cause damage and even spread hantavirus — here's how to keep your home safe",
-      "tag": "u",
-      "url": "https://www.msn.com/en-us/pets-and-animals/pets/experts-warn-rodents-nesting-in-your-hvac-unit-can-spark-fires-cause-damage-and-even-spread-hantavirus-here-s-how-to-keep-your-home-safe/ar-AA27PKe0",
-      "live": true,
-      "added": "2026-07-14T01:41:55.377Z"
     }
   ],
   "travel": [
