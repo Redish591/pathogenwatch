@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T17:31:29.065Z",
+  "last_updated": "2026-12-09T03:03:52.887Z",
   "outbreak": "Hantavirus 2026 — MV Hondius (Andes virus)",
   "keywords": [
     "hantavirus",
@@ -2446,6 +2446,15 @@
   "news": [
     {
       "src": "News",
+      "time": "08 Dec 09:34",
+      "title": "PJ.2.1, Nipah, hantavirus, measles and more: Infectious disease outbreaks that kept the world on alert in 2026",
+      "tag": "u",
+      "url": "https://www.msn.com/en-in/news/other/pj-2-1-nipah-hantavirus-measles-and-more-infectious-disease-outbreaks-that-kept-the-world-on-alert-in-2026/ar-AA2j7AYT",
+      "live": true,
+      "added": "2026-12-09T03:03:50.403Z"
+    },
+    {
+      "src": "News",
       "time": "01 Dec 11:35",
       "title": "Genomes show a deadly hantavirus spread person to person aboard a cruise ship",
       "tag": "u",
@@ -3334,15 +3343,6 @@
       "url": "https://www.sciencenews.org/article/andes-hantavirus-cruise-ship-outbreak",
       "live": true,
       "added": "2026-07-16T07:57:08.667Z"
-    },
-    {
-      "src": "News",
-      "time": "18 May 06:31",
-      "title": "Hantavirus in Africa: why climate change, rats and weak surveillance are worrying scientists",
-      "tag": "u",
-      "url": "https://theconversation.com/hantavirus-in-africa-why-climate-change-rats-and-weak-surveillance-are-worrying-scientists-282628",
-      "live": true,
-      "added": "2026-07-14T13:11:10.828Z"
     }
   ],
   "travel": [
