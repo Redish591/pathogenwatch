@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T03:03:52.887Z",
+  "last_updated": "2026-12-09T19:43:42.271Z",
   "outbreak": "Hantavirus 2026 — MV Hondius (Andes virus)",
   "keywords": [
     "hantavirus",
@@ -2446,6 +2446,15 @@
   "news": [
     {
       "src": "News",
+      "time": "09 Dec 04:20",
+      "title": "'Gold rate today' becomes Google's most searched news topic globally in 2026; Iran, Hantavirus follow",
+      "tag": "u",
+      "url": "https://www.moneycontrol.com/technology/gold-rate-today-becomes-google-s-most-searched-news-topic-globally-iran-hantavirus-follow-article-14099941.html",
+      "live": true,
+      "added": "2026-12-09T19:43:40.117Z"
+    },
+    {
+      "src": "News",
       "time": "08 Dec 09:34",
       "title": "PJ.2.1, Nipah, hantavirus, measles and more: Infectious disease outbreaks that kept the world on alert in 2026",
       "tag": "u",
@@ -3334,15 +3343,6 @@
       "url": "https://www.foxnews.com/health/passengers-hantavirus-linked-ship-may-leave-nebraska-certain-conditions-officials-say",
       "live": true,
       "added": "2026-07-16T18:57:02.914Z"
-    },
-    {
-      "src": "News",
-      "time": "13 May 06:24",
-      "title": "Hantavirus questions grow in the wake of a cruise ship outbreak",
-      "tag": "u",
-      "url": "https://www.sciencenews.org/article/andes-hantavirus-cruise-ship-outbreak",
-      "live": true,
-      "added": "2026-07-16T07:57:08.667Z"
     }
   ],
   "travel": [
