@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T02:57:34.010Z",
+  "last_updated": "2026-12-14T23:57:26.050Z",
   "outbreak": "Hantavirus 2026 — MV Hondius (Andes virus)",
   "keywords": [
     "hantavirus",
@@ -2446,6 +2446,15 @@
   "news": [
     {
       "src": "News",
+      "time": "14 Dec 03:30",
+      "title": "From hantavirus to sleep maxxing: What Google searches revealed in 2026",
+      "tag": "u",
+      "url": "https://www.msn.com/en-in/health/diseases-and-conditions/from-hantavirus-to-sleep-maxxing-what-google-searches-revealed-in-2026/ar-AA2jvQVR",
+      "live": true,
+      "added": "2026-12-14T23:57:23.824Z"
+    },
+    {
+      "src": "News",
       "time": "09 Dec 04:20",
       "title": "'Gold rate today' becomes Google's most searched news topic globally in 2026; Iran, Hantavirus follow",
       "tag": "u",
@@ -3334,15 +3343,6 @@
       "url": "https://www.washingtonpost.com/opinions/2026/07/16/hantavirus-cruise-ship-outbreak-has-ended-here-are-5-lessons/",
       "live": true,
       "added": "2026-07-17T01:51:46.533Z"
-    },
-    {
-      "src": "News",
-      "time": "11 May 11:06",
-      "title": "Passengers from hantavirus-linked ship may leave Nebraska under certain conditions, officials say",
-      "tag": "u",
-      "url": "https://www.foxnews.com/health/passengers-hantavirus-linked-ship-may-leave-nebraska-certain-conditions-officials-say",
-      "live": true,
-      "added": "2026-07-16T18:57:02.914Z"
     }
   ],
   "travel": [
