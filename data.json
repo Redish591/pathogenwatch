@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T01:22:37.376Z",
+  "last_updated": "2026-12-29T14:16:19.992Z",
   "outbreak": "Hantavirus 2026 — MV Hondius (Andes virus)",
   "keywords": [
     "hantavirus",
@@ -14,7 +14,7 @@
   ],
   "stats": {
     "confirmed_cases": 13,
-    "deaths": 3,
+    "deaths": 18,
     "countries": 26,
     "contacts_traced": 145
   },
@@ -2446,6 +2446,15 @@
   "news": [
     {
       "src": "News",
+      "time": "28 Dec 15:59",
+      "title": "Official data show 46 cases of infection and 18 deaths so far this year.",
+      "tag": "u",
+      "url": "https://www.telesurenglish.net/chile-declares-health-alert-over-hantavirus-fatality-rate/",
+      "live": true,
+      "added": "2026-12-29T14:16:17.358Z"
+    },
+    {
+      "src": "News",
       "time": "17 Dec 08:11",
       "title": "Top 5 Infectious Disease Content of 2026",
       "tag": "u",
@@ -3334,15 +3343,6 @@
       "url": "https://www.foxnews.com/health/cruise-passenger-shows-life-inside-nebraska-quarantine-after-hantavirus-exposure-scare",
       "live": true,
       "added": "2026-07-18T07:28:35.486Z"
-    },
-    {
-      "src": "News",
-      "time": "11 May 08:35",
-      "title": "Americans in Quarantine After Hantavirus Return Flight, One Tests Positive",
-      "tag": "u",
-      "url": "https://www.newsweek.com/hantavirus-cruise-ship-outbreak-update-american-positive-11935022",
-      "live": true,
-      "added": "2026-07-17T18:53:55.128Z"
     }
   ],
   "travel": [
